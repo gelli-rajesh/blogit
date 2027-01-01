@@ -4,7 +4,7 @@ source "https://rubygems.org"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "json", "< 3.0"
-gem "rails", "~> 8.0.0"
+gem "rails", "~> 8.1.4"
 ruby "3.3.5"
 # Add Sprockets
 gem "sprockets"
