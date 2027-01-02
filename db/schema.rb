@@ -20,8 +20,6 @@ ActiveRecord::Schema[8.0].define(version: 2026_12_30_094331) do
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
     t.check_constraint "LENGTH(description) <= 10000"
-    t.check_constraint "LENGTH(description) <= 10000"
-    t.check_constraint "LENGTH(title) <= 125"
     t.check_constraint "LENGTH(title) <= 125"
   end
 end
